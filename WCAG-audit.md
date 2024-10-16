@@ -4,7 +4,8 @@ Lighthouse rapport:
 Ui het rapport kwamen positieve en minder positieve resultaten terug.
 
 Niet goed:
-- Zoomen is uitgeschakeld wat problematisch is voor mensen die afhankelijk zijn van scherm vergroting voor het leesbaar maken van de content.
+- Zoomen is beperkt tot bepaalde hoeveelheid wat problematisch is voor mensen die afhankelijk zijn van scherm vergroting voor het leesbaar maken van de 
+  content.
   Door een zoomfunctie in te schakelen kunnen slecht ziende mensen makkelijker content bekijken.
 - achtergrond kleur en voorgrond kleuren hebben niet genoeg contrast wat voor sommige mensen lastig leest.
   Door gebruik te maken van andere kleur contrasten is de tekst beter leesbaar voor iedereen.
