@@ -31,7 +31,7 @@ Op een enkele image na waren er alt attributen aanwezig. Wel mochten deze wat du
 Keyboard test: Alle bekende keys zoals shift, spatiebalk, enter en de arrow keys werken op de website. Er word goed gebruik gemaakt van tab index en de website is goed te bekijken op deze manier
 
 screenreader: 
-de website is grotendeels toegankelijk maar niet volledig geoptimaliseerd voor schermlezers. De site bevat veel klikbare elementen zoals knoppen en banners en gebruikt afbeeldingen met ingebedde tekst, wat problemen opleverd voor schermlezers door slecht gebruik van labels. De pop-ups en verborgen secties zorgen ervoor dat gebruikers van schermlezers moeilijker maken om de site soepel te navigeren. De headers en landmarks lijken verder wel in orde te zijn.
+de website is grotendeels toegankelijk maar niet volledig geoptimaliseerd voor schermlezers. De site bevat veel klikbare elementen zoals knoppen en banners en gebruikt afbeeldingen met ingebedde tekst, wat problemen oplevert voor schermlezers door een enkel paar slecht beschreven aria labels. De pop-ups en verborgen secties zorgen ervoor dat gebruikers van schermlezers soms moeilijker maken om de site soepel te navigeren. Daarnaast was de navigatie niet optimaal omdat ook de list en en alle list items werden opgenoemd met verwarrende labels De headers en landmarks lijken verder wel in orde te zijn.
 
 
 
